@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>태준선생 연말연시 선물함</title>
-<meta name="description" content="태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!">
+<meta name="description" content="태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 작명 재능기부 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="태준선생 연말연시 선물함">
 <meta property="og:title" content="태준선생 연말연시 선물함">
-<meta property="og:description" content="태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!">
+<meta property="og:description" content="태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 작명 재능기부 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!">
 <meta property="og:url" content="https://pkh70837083.github.io/gift/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="태준선생 연말연시 선물함">
-<meta name="twitter:description" content="태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!">
+<meta name="twitter:description" content="태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 작명 재능기부 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!">
 <meta name="theme-color" content="#FAF7F2">
 <style>
   :root {
@@ -37,7 +37,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
     line-height: 1.55;
     word-break: keep-all;
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
   }
   .wrap {
@@ -450,10 +450,38 @@
     .app-icon { width: 44px; height: 44px; font-size: 22px; border-radius: 12px; }
     .app-title { font-size: 15px; }
   }
+
+  /* ---------- 상단 무료 웹앱 통일 바 ---------- */
+  .topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 0 2px; font-size: 12px; line-height: 1.3; color: var(--muted); word-break: keep-all; overflow-wrap: break-word; }
+  .topbar .tb-label { font-weight: 800; color: var(--gold); letter-spacing: .04em; margin-right: 2px; }
+  .topbar a, .topbar .tb-current { display: inline-flex; align-items: center; min-height: 32px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); text-decoration: none; max-width: 100%; }
+  .topbar a { color: var(--muted); }
+  .topbar a:hover { color: var(--ink); border-color: var(--gold); }
+  .topbar .tb-current { font-weight: 800; background: #1C2430; color: #fff; border-color: #1C2430; }
+
+  /* ---------- 유튜브 구독 안내 ---------- */
+  .yt-sub { display: grid; gap: 11px; justify-items: center; text-align: center; padding: 18px 16px 17px; border-radius: var(--radius); border: 1px solid var(--line); background: linear-gradient(180deg, #FFFDF8 0%, #F6EEDB 100%); box-shadow: 0 6px 18px rgba(70, 55, 20, .05); word-break: keep-all; overflow-wrap: break-word; }
+  .yt-sub .yt-lead { margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted); max-width: 32em; }
+  .yt-sub .yt-lead strong { color: var(--ink); font-weight: 800; }
+  .yt-sub .yt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 18px; border-radius: 14px; background: #1C2430; color: #F1DC9F; border: 1.5px solid #C9A24A; font-size: 14.5px; font-weight: 800; text-decoration: none; box-shadow: 0 6px 16px rgba(27, 43, 69, .18); letter-spacing: -.01em; }
+  .yt-sub .yt-btn span { color: #E8C06A; font-size: 12px; }
+  .yt-sub .yt-btn:hover { filter: brightness(1.1); }
+  .yt-sub .yt-btn:active { transform: scale(.985); }
+  .yt-sub .yt-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 </style>
 </head>
 <body>
 <div class="wrap">
+
+  <nav class="topbar" aria-label="함께 보면 좋은 무료 웹앱">
+    <span class="tb-label">무료 웹앱</span>
+    <a href="https://pkh70837083.github.io/naming/" target="_blank" rel="noopener">✍️ 태준선생 성명학</a>
+    <a href="https://pkh70837083.github.io/baby-naming/" target="_blank" rel="noopener">👶 태준선생 작명 재능기부</a>
+    <a href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener">🔮 태준선생 2027 신년운세</a>
+    <a href="https://pkh70837083.github.io/fuel/" target="_blank" rel="noopener">⛽ 태준선생 4km 최저가 주유·충전</a>
+    <a href="https://pkh70837083.github.io/food/" target="_blank" rel="noopener">🍽️ 태준선생 주변 맛집</a>
+    <span class="tb-current" aria-current="page">🎁 태준선생 연말연시 선물함</span>
+  </nav>
 
   <!-- 1. 인사 헤더 -->
   <header class="hero">
@@ -462,14 +490,14 @@
     <div class="ornament" aria-hidden="true">✦</div>
     <p class="greet">
       올 한 해 정말 감사했습니다.<br>
-      설치·로그인 없이 바로 열리는 <b>무료 생활 웹앱 4가지</b>와 <b>오디오북</b>,<br>
+      설치·로그인 없이 바로 열리는 <b>무료 생활 웹앱 5가지</b>와 <b>오디오북</b>,<br>
       <b>연말 체크리스트</b>를 한곳에 모았습니다.
     </p>
   </header>
 
-  <!-- 2. 무료 웹앱 4종 -->
-  <h2 class="section-title">무료 생활 웹앱 4종 · 로그인 없이 바로</h2>
-  <nav class="app-list" aria-label="무료 생활 웹앱 4종">
+  <!-- 2. 무료 웹앱 5종 -->
+  <h2 class="section-title">무료 생활 웹앱 5종 · 로그인 없이 바로</h2>
+  <nav class="app-list" aria-label="무료 생활 웹앱 5종">
     <a class="app-card" href="https://pkh70837083.github.io/fortune/" target="_blank" rel="noopener">
       <span class="app-icon fortune" aria-hidden="true">🔮</span>
       <span class="app-text">
@@ -483,6 +511,14 @@
       <span class="app-text">
         <span class="app-title">태준선생 성명학</span>
         <span class="app-desc">한글 발음오행·한자 원획 81수리 4격 이름 풀이</span>
+      </span>
+      <span class="app-arrow" aria-hidden="true">›</span>
+    </a>
+    <a class="app-card" href="https://pkh70837083.github.io/baby-naming/" target="_blank" rel="noopener">
+      <span class="app-icon naming" aria-hidden="true">👶</span>
+      <span class="app-text">
+        <span class="app-title">태준선생 작명 재능기부</span>
+        <span class="app-desc">예비 부모를 위한 무료 아기 작명·위인 이름 추천·A4 작명서</span>
       </span>
       <span class="app-arrow" aria-hidden="true">›</span>
     </a>
@@ -516,6 +552,11 @@
     <a class="sub-btn" href="https://www.youtube.com/@taejun7499" target="_blank" rel="noopener">▶ 유튜브 채널</a>
     <a class="sub-btn" href="https://kmong.com/@태준선생" target="_blank" rel="noopener">📚 크몽 전자책</a>
   </div>
+
+  <section class="yt-sub" aria-label="유튜브 태준 선생 구독 안내">
+    <p class="yt-lead">다음엔 또 어떤 무료 앱이 나올까 궁금하시다면 —<br>유튜브 <strong>‘태준 선생’</strong>을 구독해 주세요.<br><span style="display:block;height:6px"></span>새로운 무료 도구와 생활에 보탬 되는 지혜를<br>가장 먼저 만나 보실 수 있게 가까이서 챙겨 드리겠습니다.</p>
+    <a class="yt-btn" href="https://www.youtube.com/@taejun7499" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> 유튜브 ‘태준 선생’ 구독하러 가기 →</a>
+  </section>
 
   <!-- 4. 12월 31일 전 체크리스트 -->
   <h2 class="section-title">12월 31일 전 놓치기 쉬운 것들</h2>
@@ -599,7 +640,7 @@
   var PAGE_URL = "https://pkh70837083.github.io/gift/";
   var SHARE_MSG = [
     "🎁 태준선생 연말연시 선물함",
-    "태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!",
+    "태준선생 2027 신년운세 · 태준선생 성명학 · 태준선생 작명 재능기부 · 태준선생 최저가 주유 추천(4km 반경) · 태준선생 주변 맛집 · 무료 오디오북을 로그인 없이 한 번에!",
     PAGE_URL
   ].join("\n");
 
